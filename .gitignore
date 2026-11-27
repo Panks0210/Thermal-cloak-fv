@@ -1,0 +1,4 @@
+build/
+results/**/*.bin
+results/**/*.vtk
+__pycache__/
